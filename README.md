@@ -1,0 +1,1 @@
+# android_bootimg_zte_ums9620_p720_w205ds
